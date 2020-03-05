@@ -5,7 +5,7 @@
 
 (1) The online prediction website:http://35.221.136.245:5000/static/predict.html
 
-(2) This project studies 22 species of wild animal.
+(2) This project studies 22 species of wild animals.
 
 | **No.** | **Animal name** | **Data source** |
 | ------- | --------------- | --------------- |
